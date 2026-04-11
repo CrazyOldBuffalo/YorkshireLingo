@@ -1,0 +1,10 @@
+{
+    "slangwords": [
+        {
+            "id": 1,
+            "word": "test",
+            "definition": "test definition of the word",
+            "example": "here is a test example in use."
+        }
+    ]
+}
